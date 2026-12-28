@@ -1,0 +1,9 @@
+{
+  "name": "locale-sentry-cli",
+  "version": "0.1.0",
+  "description": "Offline translation checks for JSON catalogs",
+  "license": "Apache-2.0",
+  "engines": {"node": ">=20"},
+  "bin": {"locale-sentry": "./cli.mjs"},
+  "scripts": {"test": "node --test"}
+}
